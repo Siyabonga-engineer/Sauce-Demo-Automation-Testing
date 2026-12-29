@@ -28,8 +28,10 @@ def check_login_error(driver, username, password, expected): #This Function is r
     
 
 
-
-driver = webdriver.Chrome()
+options = webdriver.ChromeOptions()
+options.add_argument("--headless=new") #This Runs Chrome without Showing The Window 
+options.add_argument("--window-size=1920,1080") #Sets the Size of the page to 1920 wide and 1080 Height
+driver = webdriver.Chrome(options=options)
 driver.implicitly_wait(10)
 
 try:
@@ -54,6 +56,6 @@ try:
     add_to_cart(driver)
     print("Cart Test Adding PASSED")
 
-    input("Press Enter to close Chrome")
+    #input("Press Enter to close Chrome")
 finally:
     driver.quit()
