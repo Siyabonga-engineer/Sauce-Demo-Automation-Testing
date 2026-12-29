@@ -4,7 +4,7 @@ Python - Selenium Automation Testing for an Online Shopping Store
 Automated tests for [Sauce Demo](https://www.saucedemo.com), a practice online shop.
 This is a personal project I built to learn test automation.
 
-# Video Demo of Automation Test (Copy and Paste Link in Url)
+# Live Video Demo of Automation Test 
  
 https://github.com/user-attachments/assets/f810566a-a618-4f62-ae94-66b72d1ad4e1
 
