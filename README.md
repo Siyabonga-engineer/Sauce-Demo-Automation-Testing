@@ -9,8 +9,10 @@ This is a personal project I built to learn test automation.
 https://github.com/user-attachments/assets/f810566a-a618-4f62-ae94-66b72d1ad4e1
 
 #Jenkins Live Video Automation Testing 
+https://github.com/user-attachments/assets/f7c0f8a8-1b76-4cca-a48b-ca46f5937b34
 
-https://github.com/user-attachments/assets/74e8ecc6-2fe7-482c-9b68-63c0c3c62c26
+
+
 
 
 
