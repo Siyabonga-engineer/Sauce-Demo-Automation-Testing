@@ -19,6 +19,13 @@ def add_to_cart(driver): #Add to Cart Function to Automate whether the Items are
     item = driver.find_element(By.CLASS_NAME, "inventory_item_name").text
     assert item == "Sauce Labs Backpack", f"Wrong item in cart: {item}"
 
+def remove_cart(driver):
+    driver.find_element(By.ID, "remove-sauce-labs-backpack").click()
+    driver.find_element(By.ID, "continue-shopping").click()
+
+    button = driver.find_element(By.ID, "add-to-cart-sauce-labs-backpack").text
+    assert button == "Add to cart", f"BackPack was Not Removed from Cart {button}"
+
 
 def check_login_error(driver, username, password, expected): #This Function is responsible for Checking Whether the error Message Displays when Wrong Credentials are Used / Entered
     driver.get("https://www.saucedemo.com")
@@ -54,7 +61,10 @@ try:
 
 
     add_to_cart(driver)
-    print("Cart Test Adding PASSED")
+    print("PASSED: Added to Cart")
+
+    remove_cart(driver)
+    print("PASSED: Removed from Cart")
 
     #input("Press Enter to close Chrome")
 finally:
